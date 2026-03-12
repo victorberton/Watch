@@ -1,9 +1,19 @@
-# NTT Data Business Solutions Brazil
-## GrupoSC Test automation
+# Watch
 #
 ##### Authors: Victor Berton
 #
 #
+
+### Trilha Escolhida
+Eu optei por automatizar (Trilha-a) login, busca e visualização dos detalhes do filme porque são fluxos principais da jornada do usuário. Contém dados de acesso.
+
+### Evidências
+Podem ser encontradas na pasta Cypress > Screenshots
+
+### Estrutura do projeto
+O projeto possui cenários em BBD, por isso utilizei o cypress-cucumber-preprocessor.
+Os arquivos .feature com os cenários podem ser encontrados dentro da pasta e2e e os demais arquivos com códigos
+podem ser encontrados nas pastas: e2e > Autenticação | Busca | Detalhes
 
 ## Overview
 ### 🧪 Testes Automatizados - Cypress + Cucumber
@@ -19,7 +29,6 @@ Este projeto contém a automação de testes E2E utilizando o [Cypress](https://
 * esbuild
 
 ## 📦 O que cada uma faz:
-
 * cypress ->	Framework de testes end-to-end
 * @badeball/cypress-cucumber-preprocessor -> Suporte à escrita de testes em Gherkin (.feature)
 * @bahmutov/cypress-esbuild-preprocessor -> Necessário para compilar os arquivos .feature com esbuild
@@ -42,13 +51,4 @@ npm install --save-dev esbuild
 
 ### Ambientes utilizados
 * baseUrl - a configuração pode ser encontrada no arquivo cypress.config.js. 
-
-### Relatórios
-* O Cypress gera relatórios de teste automaticamente quando executado no modo headless (cypress run). Em caso de falhas, ele captura capturas de tela e vídeos para ajudar a depurar problemas. Esses arquivos são salvos em cypress/screenshots/ e cypress/videos/. Você pode personalizar relatórios e configurar pastas e formatos em cypress.config.js. Isso torna as evidências dos testes claras e fáceis de manter..
-* Nós customizamos o processo de screenshots em um único diretório nomeado com a data atual + suíte de teste, melhorando a rastreabilidade.
-
-### Cenários
-Aqui está um overview da cobertura de cenários dos testes automatizados
-Para editar os dados de cada cenário, basta alterar
-
-# ...
+* Os comandos de login, destacar e print da tela podem ser encontrados no arquivo presente na pasta Support > commands.js

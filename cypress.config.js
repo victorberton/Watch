@@ -26,6 +26,6 @@ module.exports = defineConfig({
     defaultCommandTimeout: 5000,
     viewportWidth: 1440,
     viewportHeight: 800,
-    baseUrl: "https://storefront.dev.gscdigital.com.br",
+    baseUrl: "https://www.themoviedb.org",
   },
 });
